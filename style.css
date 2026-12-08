@@ -1,0 +1,625 @@
+/* ==========================================
+   SAMABILLET — DESIGN ELEGANT
+   Bleu marine, blanc cassé et or
+   ========================================== */
+
+:root {
+    --rouge: #20294A;
+    --rouge-fonce: #151D38;
+    --rouge-clair: #F0F2F8;
+
+    --blanc: #FFFFFF;
+    --gris-fond: #F7F8FC;
+    --gris: #E2E5ED;
+
+    --texte: #252B3B;
+    --texte-secondaire: #737B8D;
+
+    --vert: #16834A;
+    --or: #C5A46D;
+    --or-clair: #F7F0E4;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    background: var(--gris-fond);
+    color: var(--texte);
+    line-height: 1.65;
+}
+
+a {
+    color: var(--rouge);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: var(--or);
+}
+
+/* ==========================================
+   EN-TETE
+   ========================================== */
+
+header {
+    background: linear-gradient(120deg, #151D38, #303B61);
+    color: var(--blanc);
+    padding: 24px 5%;
+    box-shadow: 0 5px 24px #151D3818;
+    border-bottom: 3px solid var(--or);
+}
+
+.header-contenu {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+}
+
+.logo span {
+    color: var(--or);
+}
+
+.slogan {
+    margin: 2px 0 0;
+    color: #E1E5F0;
+    font-size: 13px;
+}
+
+.badge-header {
+    padding: 8px 14px;
+    border: 1px solid #C5A46D99;
+    border-radius: 30px;
+    color: #F0DDBB;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* ==========================================
+   CONTENU PRINCIPAL
+   ========================================== */
+
+main {
+    width: min(1100px, 92%);
+    margin: 35px auto 55px;
+}
+
+.intro {
+    margin-bottom: 25px;
+}
+
+.intro h1 {
+    margin: 0 0 10px;
+    font-size: clamp(28px, 4vw, 40px);
+    line-height: 1.2;
+    letter-spacing: -0.7px;
+}
+
+.intro h1 span {
+    color: var(--rouge);
+}
+
+.intro p {
+    color: var(--texte-secondaire);
+    margin: 0;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 0.85fr);
+    align-items: start;
+    gap: 24px;
+}
+
+/* ==========================================
+   PANNEAUX ET CARTES
+   ========================================== */
+
+.panel {
+    padding: 25px;
+    border: 1px solid var(--gris);
+    border-radius: 16px;
+    background: var(--blanc);
+    box-shadow: 0 8px 30px #20294A0A;
+}
+
+.panel h2 {
+    margin: 0 0 20px;
+    font-size: 21px;
+    color: var(--rouge);
+    letter-spacing: -0.2px;
+}
+
+/* ==========================================
+   ETAPES
+   ========================================== */
+
+.etapes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 24px;
+    color: var(--texte-secondaire);
+    font-size: 13px;
+}
+
+.etape-numero {
+    display: inline-grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--rouge);
+    color: white;
+    font-weight: bold;
+    border: 2px solid #D9DDEA;
+}
+
+/* ==========================================
+   FORMULAIRES
+   ========================================== */
+
+.ligne {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.champ {
+    margin-bottom: 17px;
+}
+
+.champ label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--texte);
+}
+
+input,
+select {
+    width: 100%;
+    min-height: 45px;
+    padding: 10px 12px;
+    border: 1px solid #D7DCE7;
+    border-radius: 9px;
+    background: white;
+    color: var(--texte);
+    font: inherit;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:hover,
+select:hover {
+    border-color: #AAB3C9;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: var(--or);
+    box-shadow: 0 0 0 3px #C5A46D25;
+}
+
+/* ==========================================
+   MODES DE PAIEMENT
+   ========================================== */
+
+.modes-paiement {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.mode {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 12px;
+    border: 1px solid var(--gris);
+    border-radius: 10px;
+    background: #FFFFFF;
+    cursor: pointer;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.mode:hover {
+    border-color: var(--or);
+}
+
+.mode:has(input:checked) {
+    border-color: var(--or);
+    background: var(--or-clair);
+}
+
+.mode input {
+    width: 17px;
+    min-height: auto;
+    accent-color: var(--rouge);
+}
+
+.mode span {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* ==========================================
+   TOTAL A PAYER
+   ========================================== */
+
+.total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 16px;
+    margin: 20px 0;
+    border: 1px solid #E8D9BE;
+    border-left: 4px solid var(--or);
+    border-radius: 10px;
+    background: var(--or-clair);
+}
+
+.total strong {
+    color: var(--rouge);
+    font-size: 23px;
+}
+
+/* ==========================================
+   BOUTONS
+   ========================================== */
+
+.bouton {
+    display: block;
+    width: 100%;
+    padding: 14px 18px;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    background: var(--rouge);
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.bouton:hover {
+    background: var(--rouge-fonce);
+    color: white;
+    transform: translateY(-1px);
+}
+
+.bouton:focus-visible {
+    outline: 3px solid #C5A46D80;
+    outline-offset: 3px;
+}
+
+.bouton-imprimer {
+    margin-top: 14px;
+    background: #FFFFFF;
+    color: var(--rouge);
+    border-color: var(--gris);
+}
+
+.bouton-imprimer:hover {
+    background: var(--rouge);
+    color: white;
+}
+
+.aide {
+    margin-top: 10px;
+    color: var(--texte-secondaire);
+    font-size: 12px;
+}
+
+.erreur {
+    padding: 13px 15px;
+    margin-bottom: 18px;
+    border: 1px solid #F0C8C8;
+    border-radius: 9px;
+    background: #FFF0F0;
+    color: #A01818;
+}
+
+/* ==========================================
+   BILLET
+   ========================================== */
+
+.billet {
+    overflow: hidden;
+    border: 1px solid var(--gris);
+    border-radius: 14px;
+    background: white;
+    box-shadow: 0 8px 25px #20294A0A;
+}
+
+.billet-entete {
+    padding: 20px;
+    background: linear-gradient(120deg, #151D38, #303B61);
+    color: white;
+    border-bottom: 3px solid var(--or);
+}
+
+.billet-logo {
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.billet-entete small {
+    color: #E1E5F0;
+}
+
+.billet-trajet {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 20px;
+    border-bottom: 1px dashed var(--gris);
+}
+
+.libelle {
+    color: var(--texte-secondaire);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+}
+
+.ville {
+    font-size: 19px;
+    font-weight: 800;
+    color: var(--rouge);
+}
+
+.fleche {
+    color: var(--or);
+    font-size: 26px;
+}
+
+.billet-corps {
+    padding: 20px;
+}
+
+.details-billet {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.detail small {
+    display: block;
+    color: var(--texte-secondaire);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.detail strong {
+    overflow-wrap: anywhere;
+}
+
+.numero-billet {
+    padding: 14px;
+    margin: 15px 0;
+    border: 1px solid var(--gris);
+    border-radius: 9px;
+    background: var(--gris-fond);
+}
+
+.numero-billet small {
+    display: block;
+    color: var(--texte-secondaire);
+}
+
+.numero-billet strong {
+    color: var(--rouge);
+    font-size: 17px;
+    overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   QR CODE ET VALIDITE
+   ========================================== */
+
+.qr-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding-top: 18px;
+    border-top: 1px dashed var(--gris);
+}
+
+.qr-section img {
+    width: 135px;
+    height: 135px;
+    image-rendering: pixelated;
+    object-fit: contain;
+}
+
+.expiration {
+    flex: 1;
+    padding: 13px;
+    border: 1px solid #E8D9BE;
+    border-radius: 9px;
+    background: var(--or-clair);
+}
+
+.expiration strong {
+    display: block;
+    color: var(--rouge);
+}
+
+.resume-paiement {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px;
+    margin-top: 18px;
+    border-radius: 9px;
+    background: var(--gris-fond);
+    border: 1px solid var(--gris);
+}
+
+.resume-paiement small {
+    display: block;
+    color: var(--texte-secondaire);
+}
+
+.statut-simule {
+    display: inline-block;
+    padding: 5px 8px;
+    margin-top: 8px;
+    border-radius: 20px;
+    background: var(--or-clair);
+    color: #805B20;
+    font-size: 11px;
+    font-weight: bold;
+    border: 1px solid #E8D9BE;
+}
+
+.billet-vide {
+    min-height: 330px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    border: 2px dashed var(--gris);
+    border-radius: 13px;
+    color: var(--texte-secondaire);
+    text-align: center;
+    background: #FFFFFF;
+}
+
+.billet-vide strong {
+    color: var(--texte);
+    font-size: 17px;
+}
+
+.note-billet {
+    margin-top: 15px;
+    color: var(--texte-secondaire);
+    font-size: 12px;
+}
+
+/* ==========================================
+   PIED DE PAGE
+   ========================================== */
+
+footer {
+    padding: 22px;
+    color: var(--texte-secondaire);
+    font-size: 12px;
+    text-align: center;
+}
+
+/* ==========================================
+   ADAPTATION MOBILE
+   ========================================== */
+
+@media (max-width: 800px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .header-contenu {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .panel {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 450px) {
+    .ligne,
+    .details-billet,
+    .modes-paiement {
+        grid-template-columns: 1fr;
+    }
+
+    .qr-section {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .billet-trajet {
+        padding: 15px;
+    }
+
+    .ville {
+        font-size: 16px;
+    }
+
+    .intro h1 {
+        font-size: 28px;
+    }
+}
+
+/* ==========================================
+   IMPRESSION / PDF
+   ========================================== */
+
+@media print {
+    body {
+        background: white;
+    }
+
+    header,
+    .intro,
+    .form-panel,
+    footer,
+    .no-print {
+        display: none !important;
+    }
+
+    main {
+        width: 100%;
+        margin: 0;
+    }
+
+    .layout {
+        display: block;
+    }
+
+    .ticket-panel {
+        padding: 0;
+        border: none;
+        box-shadow: none;
+    }
+
+    .billet {
+        break-inside: avoid;
+        box-shadow: none;
+    }
+
+    .billet-entete,
+    .billet-trajet,
+    .billet-corps {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}
