@@ -2,6 +2,10 @@
 
 Buchungsplattform für Tickets im Landverkehr, insbesondere für Reisen zwischen Dakar und den Regionen Senegals.
 
+# Blick
+<img width="437" height="513" alt="sb" src="https://github.com/user-attachments/assets/98eef41e-b511-4948-817f-44d7a5c69d9e" />
+
+
 ## Was macht das Projekt
 - Darstellung der Strecken und bedienten Ziele
 - Einsicht in Reiseinformationen und Buchung von Tickets
